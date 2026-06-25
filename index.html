@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мамасабирова Мээрим Мирбековна | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">Meri Portfolio</div>
+    <ul>
+        <li><a href="#about">Мен жөнүндө</a></li>
+        <li><a href="#skills">Көндүмдөр</a></li>
+        <li><a href="#projects">Долбоорлор</a></li>
+        <li><a href="#contact">Байланыш</a></li>
+    </ul>
+</nav>
+
+<header class="hero">
+    <img src="Снимок экрана 2025-05-30 120203.png" class="profile" alt="Профиль сүрөтү">
+
+    <h1>Мамасабирова Мээрим Мирбековна</h1>
+    <p>Жумаш Раимкулов атындагы кесиптик лицейдин 2-курсунун студенти</p>
+    <button onclick="scrollToGame()">🎮 Оюнду ачуу</button>
+</header>
+
+<section id="about" class="card">
+    <h2>Мен жөнүндө</h2>
+    <p>
+        Мен веб-технологияларга кызыгам.
+        HTML, CSS жана Figma менен иштегенди үйрөндүм.
+        Командада иштөөнү жакшы көрөм жана
+        жаңы билимдерди өздөштүрүүгө аракет кылам.
+    </p>
+</section>
+
+<section id="skills" class="card">
+    <h2>Көндүмдөр</h2>
+    <div class="skill">
+        <span>HTML</span>
+        <div class="bar">
+            <div style="width:90%"></div>
+        </div>
+    </div>
+    <div class="skill">
+        <span>CSS</span>
+        <div class="bar">
+            <div style="width:85%"></div>
+        </div>
+    </div>
+    <div class="skill">
+        <span>Figma</span>
+        <div class="bar">
+            <div style="width:80%"></div>
+        </div>
+    </div>
+    <div class="skill">
+        <span>Microsoft Word</span>
+        <div class="bar">
+            <div style="width:90%"></div>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="card">
+    <h2>Менин долбоорлорум</h2>
+    <div class="project">
+        <h3>🧮 Math Kids Adventure</h3>
+        <p>Башталгыч класстар үчүн математикалык оюн.</p>
+        <ul>
+            <li>Атын жазып кирүү</li>
+            <li>Таймер</li>
+            <li>Упай системасы</li>
+            <li>4 деңгээл</li>
+        </ul>
+    </div>
+</section>
+
+<section id="gameSection" class="card game-card">
+    <h2>🎮 Math Kids Adventure</h2>
+    <div id="login">
+        <input type="text" id="playerName" placeholder="Атыңды киргиз">
+        <button onclick="startGame()">Оюнду баштоо</button>
+    </div>
+    <div id="game">
+        <h3>Упай: <span id="score">0</span></h3>
+        <h3>Убакыт: <span id="timer">60</span></h3>
+        <h3>Деңгээл: <span id="level">1</span></h3>
+        <div id="question"></div>
+        <input type="number" id="answer" placeholder="Жооп">
+        <button onclick="checkAnswer()">Жооп берүү</button>
+        <p id="result"></p>
+    </div>
+</section>
+
+<section id="contact" class="card">
+    <h2>Байланыш</h2>
+    <p>📞 0709 432 009</p>
+    <p>📧 Begievameerim7@gmail.com</p>
+</section>
+
+<footer>
+    © 2026 Мамасабирова Мээрим Мирбековна
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
